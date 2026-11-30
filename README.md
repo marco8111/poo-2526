@@ -1,1 +1,1 @@
-O laboratório basicamente é para ver a estrutura de um programa e posteriormente escrever um "Hello, World"
+"#Lab 05 - POO: Classes, Encapsulamento, Composição, Herança e Identidade" 
